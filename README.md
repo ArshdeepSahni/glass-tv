@@ -193,5 +193,5 @@ The installer is `./glass`, Python 3 with nothing to install.
 - [DESIGN.md](DESIGN.md): Glass's design language
 - [docs/design/](docs/design/): the installer and the website
 
-Glass started from the open-source tvhome launcher. Fonts, pictures and libraries from elsewhere, and their licences,
+Glass is under the MIT licence, see [LICENSE](LICENSE). It started from the open-source tvhome launcher. Fonts, pictures and libraries from elsewhere, and their licences,
 are in [NOTICE.md](NOTICE.md).
